@@ -70,6 +70,27 @@ body { background:radial-gradient(ellipse at 80% -10%,#24252b 0,transparent 42%)
 :root:not([data-theme="dark"]) .quick-dock { background:#fffdf8ed; border-color:var(--line); box-shadow:var(--shadow); }
 :root:not([data-theme="dark"]) .quick-dock .quick-focus { background:linear-gradient(145deg,#f1dbb7,#c4a579); color:#211a12; }
 :root:not([data-theme="dark"]) .quick-dock .quick-focus:hover { background:#dbc096; }
+/* Focus room: a quieter hierarchy around the timer and session details. */
+#viewRoot:has(.timer-card) { max-width:1200px; margin-inline:auto; }
+#viewRoot > .two-col:has(.timer-card) { grid-template-columns:minmax(0,1.15fr) minmax(300px,.85fr); gap:20px; align-items:stretch; }
+#viewRoot .timer-card { position:relative; overflow:hidden; padding:clamp(24px,4vw,48px); border-radius:24px; }
+#viewRoot .timer-card::before { content:""; position:absolute; width:300px; height:300px; border:1px solid var(--line); border-radius:50%; top:-180px; right:-100px; box-shadow:0 0 0 36px color-mix(in srgb,var(--accent) 5%,transparent),0 0 0 72px color-mix(in srgb,var(--accent) 3%,transparent); pointer-events:none; }
+#viewRoot .timer-mode { display:inline-flex; align-items:center; gap:8px; padding:7px 12px; border:1px solid var(--line); border-radius:999px; background:var(--panel2); color:var(--muted); font-size:10px; letter-spacing:.13em; }
+#viewRoot .timer-mode::before { content:""; width:7px; height:7px; border-radius:50%; background:var(--accent); }
+#viewRoot .timer-number { font-size:clamp(72px,9vw,112px); font-weight:700; line-height:1.1; letter-spacing:-.065em; margin:30px 0 25px; }
+#viewRoot .timer-controls { gap:9px; }
+#viewRoot .timer-controls .btn { min-height:44px; padding:10px 16px; }
+#viewRoot .timer-controls .btn.primary { min-width:150px; }
+#viewRoot .timer-settings { margin-top:28px; padding-top:22px; border-top:1px solid var(--line); gap:12px; }
+#viewRoot .timer-settings label { display:flex; align-items:center; gap:7px; color:var(--muted); }
+#viewRoot .timer-settings .field { width:58px; text-align:center; }
+#viewRoot .strict-focus-callout { text-align:left; margin-top:22px; padding:16px; border-color:var(--line); background:color-mix(in srgb,var(--panel2) 80%,transparent); }
+#viewRoot > .two-col:has(.timer-card) > .card:not(.timer-card) { padding:clamp(24px,3vw,36px)!important; border-radius:24px; }
+#viewRoot > .two-col:has(.timer-card) > .card:not(.timer-card) h2 { font-size:23px!important; letter-spacing:-.035em; margin:10px 0 7px!important; }
+#viewRoot > .two-col:has(.timer-card) .form-group label { letter-spacing:.08em; }
+#viewRoot > .two-col:has(.timer-card) .select { min-height:44px; }
+@media(max-width:800px){#viewRoot > .two-col:has(.timer-card){grid-template-columns:1fr} #viewRoot .timer-card{padding:28px 20px} #viewRoot .timer-number{font-size:clamp(68px,18vw,96px);margin:25px 0} }
+@media(max-width:420px){#viewRoot .timer-controls .btn{flex:1 1 42%} #viewRoot .strict-focus-callout{flex-direction:column;align-items:stretch} #viewRoot .timer-settings{justify-content:flex-start} }
 .quick-dock .quick-focus, :root:not([data-theme="dark"]) .quick-dock .quick-focus { background:transparent; color:var(--muted); }
 .quick-dock .quick-focus:hover, :root:not([data-theme="dark"]) .quick-dock .quick-focus:hover { background:var(--accent3); color:var(--accent); }
 .quick-dock button.active, .quick-dock .quick-focus.active, :root:not([data-theme="dark"]) .quick-dock button.active, :root:not([data-theme="dark"]) .quick-dock .quick-focus.active { background:linear-gradient(145deg,#f1dbb7,#c4a579); color:#211a12; }
