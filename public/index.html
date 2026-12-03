@@ -56,17 +56,20 @@ body { background:radial-gradient(ellipse at 80% -10%,#24252b 0,transparent 42%)
 .card, .btn, .field, .select { transition:border-color .2s,box-shadow .2s,transform .2s; }
 .card:hover { border-color:#55565c; }
 @media(max-width:760px){.login-panel{background:radial-gradient(ellipse at top,#28272a,#090a0d 60%)} }
-:root:not([data-theme="dark"]) body { background:radial-gradient(ellipse at 80% -10%,#fff 0,transparent 45%),#eff1ed; }
-:root:not([data-theme="dark"]) .card, :root:not([data-theme="dark"]) .modal, :root:not([data-theme="dark"]) .app-menu, :root:not([data-theme="dark"]) .phone-panel { background:linear-gradient(155deg,#fff,#f5f6f3); border-color:var(--line); box-shadow:var(--shadow); }
-:root:not([data-theme="dark"]) .hero, :root:not([data-theme="dark"]) .timer-card, :root:not([data-theme="dark"]) .focus-overlay-card { background:linear-gradient(125deg,#edf5ee,#fff); }
-:root:not([data-theme="dark"]) .login-intro { background:linear-gradient(145deg,#355844,#4b7059 55%,#6b8e70); }
+:root:not([data-theme="dark"]) { --bg:#f4f1eb; --panel:#fffdfa; --panel2:#eeeae2; --ink:#252320; --muted:#6e6860; --line:#ded7cc; --accent:#77542d; --accent2:#e8dcc9; --accent3:#f5eddf; --red:#a7443e; --redbg:#fbeae7; --shadow:0 12px 32px rgba(67,51,32,.09), inset 0 1px rgba(255,255,255,.85); color-scheme:light; }
+:root:not([data-theme="dark"]) body { background:radial-gradient(ellipse at 80% -10%,#fffdf8 0,transparent 45%),#f4f1eb; }
+:root:not([data-theme="dark"]) .card, :root:not([data-theme="dark"]) .modal, :root:not([data-theme="dark"]) .app-menu, :root:not([data-theme="dark"]) .phone-panel { background:linear-gradient(155deg,#fffefa,#f4f0e9); border-color:var(--line); box-shadow:var(--shadow); }
+:root:not([data-theme="dark"]) .hero, :root:not([data-theme="dark"]) .timer-card, :root:not([data-theme="dark"]) .focus-overlay-card { background:linear-gradient(125deg,#ede3d3,#fffdfa 72%); }
+:root:not([data-theme="dark"]) .login-intro { background:radial-gradient(ellipse at 20% 15%,#806a4e 0,transparent 45%),linear-gradient(140deg,#3b3833,#19191b 80%); }
 :root:not([data-theme="dark"]) .login-panel { background:var(--bg); }
-:root:not([data-theme="dark"]) .brand-mark, :root:not([data-theme="dark"]) .login-card-mark { background:var(--accent); color:#fff; }
-:root:not([data-theme="dark"]) .btn { background:linear-gradient(180deg,#fff,#eff2ed); border-color:var(--line); color:var(--ink); }
-:root:not([data-theme="dark"]) .btn.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+:root:not([data-theme="dark"]) .brand-mark, :root:not([data-theme="dark"]) .login-card-mark { background:linear-gradient(145deg,#f0d8af,#c5a77c); color:#292016; }
+:root:not([data-theme="dark"]) .btn { background:linear-gradient(180deg,#fffefa,#eee9e0); border-color:var(--line); color:var(--ink); }
+:root:not([data-theme="dark"]) .btn:hover { background:linear-gradient(180deg,#fff,#e8e0d3); }
+:root:not([data-theme="dark"]) .btn.primary { background:linear-gradient(180deg,#f1dbb7,#c4a579); border-color:#c4a579; color:#211a12; }
 :root:not([data-theme="dark"]) .field, :root:not([data-theme="dark"]) .select, :root:not([data-theme="dark"]) .textarea, :root:not([data-theme="dark"]) .note-editor input, :root:not([data-theme="dark"]) .note-editor textarea { background:#fff; color:var(--ink); border-color:var(--line); }
-:root:not([data-theme="dark"]) .quick-dock { background:#f9faf7ed; border-color:var(--line); box-shadow:var(--shadow); }
-:root:not([data-theme="dark"]) .quick-dock .quick-focus { background:var(--accent); color:#fff; }
+:root:not([data-theme="dark"]) .quick-dock { background:#fffdf8ed; border-color:var(--line); box-shadow:var(--shadow); }
+:root:not([data-theme="dark"]) .quick-dock .quick-focus { background:linear-gradient(145deg,#f1dbb7,#c4a579); color:#211a12; }
+:root:not([data-theme="dark"]) .quick-dock .quick-focus:hover { background:#dbc096; }
 @media (max-width: 480px) {
   .topbar > div:first-child, .top-actions, .settings-row > div, .hero > div, .note-attachments-head > div { min-width: 0; }
   .topbar { flex-wrap: wrap; }
