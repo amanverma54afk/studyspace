@@ -70,6 +70,9 @@ body { background:radial-gradient(ellipse at 80% -10%,#24252b 0,transparent 42%)
 :root:not([data-theme="dark"]) .quick-dock { background:#fffdf8ed; border-color:var(--line); box-shadow:var(--shadow); }
 :root:not([data-theme="dark"]) .quick-dock .quick-focus { background:linear-gradient(145deg,#f1dbb7,#c4a579); color:#211a12; }
 :root:not([data-theme="dark"]) .quick-dock .quick-focus:hover { background:#dbc096; }
+.quick-dock .quick-focus, :root:not([data-theme="dark"]) .quick-dock .quick-focus { background:transparent; color:var(--muted); }
+.quick-dock .quick-focus:hover, :root:not([data-theme="dark"]) .quick-dock .quick-focus:hover { background:var(--accent3); color:var(--accent); }
+.quick-dock button.active, .quick-dock .quick-focus.active, :root:not([data-theme="dark"]) .quick-dock button.active, :root:not([data-theme="dark"]) .quick-dock .quick-focus.active { background:linear-gradient(145deg,#f1dbb7,#c4a579); color:#211a12; }
 @media (max-width: 480px) {
   .topbar > div:first-child, .top-actions, .settings-row > div, .hero > div, .note-attachments-head > div { min-width: 0; }
   .topbar { flex-wrap: wrap; }
@@ -82,6 +85,17 @@ body { background:radial-gradient(ellipse at 80% -10%,#24252b 0,transparent 42%)
 </style>
 <script>
 document.addEventListener('DOMContentLoaded', () => {
+  const syncQuickNav = () => {
+    const selected = document.querySelector('.app-menu-item.active[data-view]')?.dataset.view;
+    document.querySelectorAll('#quickDock button').forEach(button => {
+      const active = (button.id === 'quickFocusStart' ? 'focus' : button.dataset.view) === selected;
+      button.classList.toggle('active', active);
+      if (active) button.setAttribute('aria-current', 'page'); else button.removeAttribute('aria-current');
+    });
+  };
+  const menu = document.querySelector('#appMenu');
+  if (menu) new MutationObserver(syncQuickNav).observe(menu, {subtree:true, attributes:true, attributeFilter:['class']});
+  syncQuickNav();
   const brand = document.querySelector('.topbar-brand');
   const heading = document.querySelector('#pageTitle');
   if (brand) {
