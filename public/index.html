@@ -10,6 +10,8 @@
 <meta name="apple-mobile-web-app-title" content="Study Space">
 <meta name="mobile-web-app-capable" content="yes">
 <title>Study Space</title>
+<meta name="description" content="Organise your semester, tasks, notes and study sessions with Study Space.">
+<link rel="icon" type="image/png" sizes="192x192" href="/icons/study-space-192.png">
 <style>
 :root{--bg:#eff1ed;--panel:#f9faf7;--panel2:#f2f4f0;--ink:#20251f;--muted:#70786f;--line:#dfe3dc;--accent:#4b7059;--accent2:#dce9de;--accent3:#edf5ee;--yellow:#f1d8a8;--red:#ba625d;--redbg:#fff0ed;--blue:#7c96ad;--shadow:0 12px 32px rgba(28,38,29,.055);--radius:18px;color-scheme:light}
 :root[data-theme="dark"]{--bg:#151a17;--panel:#1d2420;--panel2:#202823;--ink:#edf2ed;--muted:#a0ada2;--line:#313b33;--accent:#9ac2a1;--accent2:#2b4031;--accent3:#202e24;--yellow:#655238;--red:#ee8d82;--redbg:#442624;--blue:#a4bfd5;--shadow:0 12px 32px rgba(0,0,0,.18);color-scheme:dark}
@@ -26,6 +28,62 @@
 .app.login-screen{display:block;max-width:none;min-height:100vh}.app.login-screen aside,.app.login-screen .topbar{display:none}.app.login-screen main{padding:0;min-height:100vh}.app.login-screen #viewRoot{min-height:100vh}.login-page{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(360px,.95fr);min-height:100vh;background:var(--bg)}.login-intro{display:flex;flex-direction:column;justify-content:space-between;min-height:100vh;padding:clamp(28px,5vw,72px);background:linear-gradient(145deg,#355844,#4b7059 55%,#6b8e70);color:#fff}.login-brand{display:flex;align-items:center;gap:12px;font-size:17px;font-weight:750;letter-spacing:-.3px}.login-brand .brand-mark{background:rgba(255,255,255,.16);box-shadow:none}.login-intro-copy{max-width:520px;margin:50px auto}.login-intro-copy .eyebrow{color:#d5e4d7}.login-intro-copy h1{font-size:clamp(36px,5vw,62px);line-height:1.04;letter-spacing:-2.2px;margin:15px 0}.login-intro-copy p{max-width:440px;color:#e2ece3;font-size:16px;line-height:1.7}.login-points{display:grid;gap:14px;margin-top:38px;color:#f2f7f2;font-size:13px}.login-points span{display:inline-grid;place-items:center;width:28px;height:28px;border:1px solid rgba(255,255,255,.3);border-radius:9px;margin-right:10px;font-size:10px;color:#d7e6d8}.login-footnote{color:#d5e4d7;font-size:12px}.login-panel{display:flex;flex-direction:column;justify-content:center;align-items:center;padding:34px;background:var(--bg)}.login-card{width:min(100%,420px);padding:clamp(24px,4vw,40px);border-radius:22px}.login-card-mark{display:none}.login-card .eyebrow{margin-top:7px}.login-card h2{font-size:30px;letter-spacing:-1px;margin:9px 0 4px}.login-subtitle{font-size:13px;color:var(--muted);margin:0 0 25px}.login-card label{font-size:10px;font-weight:750;letter-spacing:.6px;color:var(--muted)}.login-card .field{margin-top:6px;padding:12px}.login-submit{width:100%;justify-content:space-between;margin-top:22px;padding:12px 15px}.login-local-note{display:flex;gap:10px;margin-top:20px;padding:12px;border-radius:11px;background:var(--panel2);color:var(--muted);font-size:10px;line-height:1.55}.login-local-note>span:first-child{font-size:14px;color:var(--accent)}.login-local-note strong{color:var(--ink);font-size:10px}.login-panel-caption{margin-top:18px;color:var(--muted);font-size:10px}@media(max-width:760px){.app.login-screen main{padding:0}.login-page{grid-template-columns:1fr}.login-intro{display:none}.login-panel{min-height:100vh;padding:22px;background:linear-gradient(160deg,var(--accent3),var(--bg) 42%)}.login-card-mark{display:grid;place-items:center;width:43px;height:43px;margin-bottom:18px;border-radius:14px;background:var(--accent);color:#fff;font-weight:800}.login-card{box-shadow:var(--shadow)}.login-card h2{font-size:27px}}
 .auth-message{padding:10px 12px;margin:0 0 17px;border-radius:10px;background:var(--accent3);color:var(--accent);font-size:11px;line-height:1.5}.auth-message.error{background:var(--redbg);color:var(--red)}.auth-message.success{background:var(--accent3);color:var(--accent)}.password-hint{display:block;margin-top:6px}.login-button-row{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:16px}.login-button-row .btn{min-height:42px}.login-or{display:flex;align-items:center;gap:10px;margin:17px 0;color:var(--muted);font-size:10px}.login-or:before,.login-or:after{content:"";height:1px;flex:1;background:var(--line)}.provider-button{width:100%;justify-content:center;min-height:42px;margin-bottom:8px}.facebook-mark{display:grid;place-items:center;width:19px;height:19px;border-radius:50%;background:#1877f2;color:white;font-family:Arial,sans-serif;font-weight:800}.phone-panel{margin:9px 0 13px;padding:14px;border:1px solid var(--line);border-radius:12px;background:var(--panel2)}.phone-panel label{display:block;margin:4px 0}.phone-panel .field{margin-bottom:10px}.phone-panel button{width:100%;justify-content:center;margin:4px 0 10px}.phone-panel small{color:var(--muted);font-size:10px}.recaptcha-container{margin:7px 0}.login-preview-link{display:block;margin:13px auto 0;border:0;background:none;color:var(--muted);font-size:11px;text-decoration:underline;text-underline-offset:3px}.cloud-sync{color:var(--muted);font-size:10px;white-space:nowrap}
 .role-banner{padding:11px 14px;margin:0 0 17px;border:1px solid var(--line);border-radius:12px;background:var(--accent3);color:var(--ink);font-size:12px}.role-banner strong{color:var(--accent)}.read-only #topAdd,.read-only [data-act="subject-add"],.read-only [data-act="unit-add"],.read-only [data-act="topic-add"],.read-only [data-act="topic-add-inline"],.read-only [data-act="task-add"],.read-only [data-act="task-edit"],.read-only [data-act="task-toggle"],.read-only [data-act="task-delete"],.read-only [data-act="subject-edit"],.read-only [data-act="subject-delete"],.read-only [data-act="unit-menu"],.read-only [data-act="topic-edit"],.read-only [data-act="topic-toggle"],.read-only [data-act="topic-delete"],.read-only [data-act="note-add"],.read-only [data-act="note-pin"],.read-only [data-act="note-delete"],.read-only [data-act="import"],.read-only [data-act="reset"]{display:none!important}.read-only:not(.login-screen) #viewRoot input:not(#subjectSearch):not(#taskSearch):not(#noteSearch):not(#workLength):not(#breakLength):not(#longBreakLength):not(#focusCycle):not(#setSemesterNumber):not(#setSemester):not(#setYear):not(#setStart):not(#setEnd):not(#setGoal),.read-only:not(.login-screen) #viewRoot textarea,.read-only:not(.login-screen) #viewRoot select:not(#taskFilter){pointer-events:none;opacity:.72}.read-only #viewRoot #timerStart,.read-only #viewRoot #timerReset,.read-only #viewRoot #timerMode{display:inline-flex}</style>
+<style>
+:root, :root[data-theme="dark"] {
+  --bg:#090a0d; --panel:#15171c; --panel2:#1d2026; --ink:#f3f4f6;
+  --muted:#a3a9b3; --line:#343840; --accent:#d5bb91; --accent2:#39332d;
+  --accent3:#252321; --yellow:#e4bb75; --red:#f08e88; --redbg:#3a2426;
+  --blue:#a4b9ce; --shadow:0 18px 50px rgba(0,0,0,.34), inset 0 1px rgba(255,255,255,.045);
+  color-scheme:dark;
+}
+body { background:radial-gradient(ellipse at 80% -10%,#24252b 0,transparent 42%),#090a0d; }
+.card, .modal, .app-menu, .phone-panel { background:linear-gradient(155deg,#22252b 0%,#15171c 45%,#101216 100%); border-color:#383c44; box-shadow:var(--shadow); }
+.hero, .timer-card, .focus-overlay-card { background:linear-gradient(125deg,#2b2a29 0%,#1a1c21 45%,#101216 100%); }
+.login-intro { background:radial-gradient(ellipse at 20% 15%,#4a4035 0,transparent 38%),linear-gradient(140deg,#23252b,#090a0d 75%); }
+.login-panel { background:radial-gradient(ellipse at top right,#26282e,#0b0c0f 65%); }
+.login-intro-copy .eyebrow,.login-footnote { color:#d5bb91; }
+.login-intro-copy p,.login-points { color:#dddfe3; }
+.brand-mark,.login-card-mark { background:linear-gradient(145deg,#f0d8af,#ac8e64); color:#17130f; box-shadow:0 5px 20px #c9a87924,inset 0 1px #fff9; }
+.btn { background:linear-gradient(180deg,#30333a,#1e2026); border-color:#464a52; box-shadow:inset 0 1px #ffffff12,0 4px 12px #0003; }
+.btn:hover { background:linear-gradient(180deg,#3c3f46,#292c33); }
+.btn.primary, :root[data-theme="dark"] .btn.primary { color:#17130f; background:linear-gradient(180deg,#f1dbb7,#c4a579); border-color:#e4cda8; }
+.field,.select,.textarea,.note-editor input,.note-editor textarea { background:#101216; color:var(--ink); border-color:#41454d; }
+.quick-dock { background:#17191deF; border-color:#41444b; box-shadow:0 15px 45px #0009,inset 0 1px #ffffff18; }
+.quick-dock .quick-focus { background:linear-gradient(145deg,#e8d0aa,#b99b6f); color:#17130f; }
+.quick-dock .quick-focus:hover { background:#efd9b4; }
+.page-title { letter-spacing:-.045em; }
+.card, .btn, .field, .select { transition:border-color .2s,box-shadow .2s,transform .2s; }
+.card:hover { border-color:#55565c; }
+@media(max-width:760px){.login-panel{background:radial-gradient(ellipse at top,#28272a,#090a0d 60%)} }
+@media (max-width: 480px) {
+  .topbar > div:first-child, .top-actions, .settings-row > div, .hero > div, .note-attachments-head > div { min-width: 0; }
+  .topbar { flex-wrap: wrap; }
+  .top-actions { flex-wrap: wrap; max-width: 100%; }
+  .calendar-grid { overflow: hidden; }
+  .cal-cell { min-width: 0; overflow-wrap: anywhere; }
+  .note-attachments-head, .settings-row { flex-wrap: wrap; }
+  .topbar-brand { cursor: pointer; }
+}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const brand = document.querySelector('.topbar-brand');
+  const heading = document.querySelector('#pageTitle');
+  if (brand) {
+    brand.setAttribute('role', 'button');
+    brand.setAttribute('tabindex', '0');
+    brand.setAttribute('aria-label', 'Study Space dashboard');
+    const home = () => document.querySelector('.app-menu-item[data-view="dashboard"]')?.click();
+    brand.addEventListener('click', home);
+    brand.addEventListener('keydown', event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); home(); } });
+  }
+  if (heading) {
+    const updateTitle = () => { document.title = document.querySelector('.app.login-screen') ? 'Sign in | Study Space' : `${heading.textContent} | Study Space`; };
+    new MutationObserver(updateTitle).observe(heading, { childList: true, characterData: true, subtree: true });
+    updateTitle();
+  }
+});
+</script>
 </head>
 <body>
 <div class="app">
