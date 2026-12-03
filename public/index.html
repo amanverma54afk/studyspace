@@ -29,7 +29,8 @@
 .auth-message{padding:10px 12px;margin:0 0 17px;border-radius:10px;background:var(--accent3);color:var(--accent);font-size:11px;line-height:1.5}.auth-message.error{background:var(--redbg);color:var(--red)}.auth-message.success{background:var(--accent3);color:var(--accent)}.password-hint{display:block;margin-top:6px}.login-button-row{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:16px}.login-button-row .btn{min-height:42px}.login-or{display:flex;align-items:center;gap:10px;margin:17px 0;color:var(--muted);font-size:10px}.login-or:before,.login-or:after{content:"";height:1px;flex:1;background:var(--line)}.provider-button{width:100%;justify-content:center;min-height:42px;margin-bottom:8px}.facebook-mark{display:grid;place-items:center;width:19px;height:19px;border-radius:50%;background:#1877f2;color:white;font-family:Arial,sans-serif;font-weight:800}.phone-panel{margin:9px 0 13px;padding:14px;border:1px solid var(--line);border-radius:12px;background:var(--panel2)}.phone-panel label{display:block;margin:4px 0}.phone-panel .field{margin-bottom:10px}.phone-panel button{width:100%;justify-content:center;margin:4px 0 10px}.phone-panel small{color:var(--muted);font-size:10px}.recaptcha-container{margin:7px 0}.login-preview-link{display:block;margin:13px auto 0;border:0;background:none;color:var(--muted);font-size:11px;text-decoration:underline;text-underline-offset:3px}.cloud-sync{color:var(--muted);font-size:10px;white-space:nowrap}
 .role-banner{padding:11px 14px;margin:0 0 17px;border:1px solid var(--line);border-radius:12px;background:var(--accent3);color:var(--ink);font-size:12px}.role-banner strong{color:var(--accent)}.read-only #topAdd,.read-only [data-act="subject-add"],.read-only [data-act="unit-add"],.read-only [data-act="topic-add"],.read-only [data-act="topic-add-inline"],.read-only [data-act="task-add"],.read-only [data-act="task-edit"],.read-only [data-act="task-toggle"],.read-only [data-act="task-delete"],.read-only [data-act="subject-edit"],.read-only [data-act="subject-delete"],.read-only [data-act="unit-menu"],.read-only [data-act="topic-edit"],.read-only [data-act="topic-toggle"],.read-only [data-act="topic-delete"],.read-only [data-act="note-add"],.read-only [data-act="note-pin"],.read-only [data-act="note-delete"],.read-only [data-act="import"],.read-only [data-act="reset"]{display:none!important}.read-only:not(.login-screen) #viewRoot input:not(#subjectSearch):not(#taskSearch):not(#noteSearch):not(#workLength):not(#breakLength):not(#longBreakLength):not(#focusCycle):not(#setSemesterNumber):not(#setSemester):not(#setYear):not(#setStart):not(#setEnd):not(#setGoal),.read-only:not(.login-screen) #viewRoot textarea,.read-only:not(.login-screen) #viewRoot select:not(#taskFilter){pointer-events:none;opacity:.72}.read-only #viewRoot #timerStart,.read-only #viewRoot #timerReset,.read-only #viewRoot #timerMode{display:inline-flex}</style>
 <style>
-:root, :root[data-theme="dark"] {
+.cloud-sync { display: none; }
+:root[data-theme="dark"] {
   --bg:#090a0d; --panel:#15171c; --panel2:#1d2026; --ink:#f3f4f6;
   --muted:#a3a9b3; --line:#343840; --accent:#d5bb91; --accent2:#39332d;
   --accent3:#252321; --yellow:#e4bb75; --red:#f08e88; --redbg:#3a2426;
@@ -55,6 +56,17 @@ body { background:radial-gradient(ellipse at 80% -10%,#24252b 0,transparent 42%)
 .card, .btn, .field, .select { transition:border-color .2s,box-shadow .2s,transform .2s; }
 .card:hover { border-color:#55565c; }
 @media(max-width:760px){.login-panel{background:radial-gradient(ellipse at top,#28272a,#090a0d 60%)} }
+:root:not([data-theme="dark"]) body { background:radial-gradient(ellipse at 80% -10%,#fff 0,transparent 45%),#eff1ed; }
+:root:not([data-theme="dark"]) .card, :root:not([data-theme="dark"]) .modal, :root:not([data-theme="dark"]) .app-menu, :root:not([data-theme="dark"]) .phone-panel { background:linear-gradient(155deg,#fff,#f5f6f3); border-color:var(--line); box-shadow:var(--shadow); }
+:root:not([data-theme="dark"]) .hero, :root:not([data-theme="dark"]) .timer-card, :root:not([data-theme="dark"]) .focus-overlay-card { background:linear-gradient(125deg,#edf5ee,#fff); }
+:root:not([data-theme="dark"]) .login-intro { background:linear-gradient(145deg,#355844,#4b7059 55%,#6b8e70); }
+:root:not([data-theme="dark"]) .login-panel { background:var(--bg); }
+:root:not([data-theme="dark"]) .brand-mark, :root:not([data-theme="dark"]) .login-card-mark { background:var(--accent); color:#fff; }
+:root:not([data-theme="dark"]) .btn { background:linear-gradient(180deg,#fff,#eff2ed); border-color:var(--line); color:var(--ink); }
+:root:not([data-theme="dark"]) .btn.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+:root:not([data-theme="dark"]) .field, :root:not([data-theme="dark"]) .select, :root:not([data-theme="dark"]) .textarea, :root:not([data-theme="dark"]) .note-editor input, :root:not([data-theme="dark"]) .note-editor textarea { background:#fff; color:var(--ink); border-color:var(--line); }
+:root:not([data-theme="dark"]) .quick-dock { background:#f9faf7ed; border-color:var(--line); box-shadow:var(--shadow); }
+:root:not([data-theme="dark"]) .quick-dock .quick-focus { background:var(--accent); color:#fff; }
 @media (max-width: 480px) {
   .topbar > div:first-child, .top-actions, .settings-row > div, .hero > div, .note-attachments-head > div { min-width: 0; }
   .topbar { flex-wrap: wrap; }
